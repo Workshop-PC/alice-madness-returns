@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). PCGamingWiki and Nexus refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. PCGamingWiki and Nexus refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ## Engine and modding
 - UE3, engine build 6760, package version 690; UE Explorer lists it as working (scripts) - https://github.com/EliotVU/Unreal-Library - checked 2026-11-21 - new - [reported]
@@ -29,3 +29,13 @@ Luke Ross R.E.A.L. mod; Flawless Widescreen profile; Geo-3D / 3Dmigoto / ReShade
 
 ## Best first step [hypothesis]
 MadnessPatch first (frame-rate-independent physics and a console). Then stereo through VorpX or the 3D Vision path plus the Helix fix. For a real VR mod, use the free-camera table's camera structure as the anchor for head tracking in a d3d9 hook.
+
+## Check-in 2026-11-29
+- MadnessPatch 4.0.5 released 2026-11-28 (fixes a crash on Windows 7); 4.0.4 (2026-11-11) and 4.0.3 (2026-10-31) came before it; the 2026-11-21 line named no version - https://github.com/Wemino/MadnessPatch/releases - checked 2026-11-29 - new - [reported]
+- Alice: Madness Returns ReDecked (PixelCraftWizard, repo created 2026-11-27, GPL-2.0, v1.3 on 2026-11-28): a Steam Deck edition built on the MadnessPatch source, adding an in-game settings overlay with field of view, cutscene FOV, output resolution, 3D render scale and display matching - https://github.com/PixelCraftWizard/Alice-Madness-Returns-ReDecked - checked 2026-11-29 - new - [reported]
+- ReDecked's FOV and render-scale code is a second open-source map of where the camera FOV and the render size live in this exe - [hypothesis]
+- Still on the VorpX supported-games list (no profile details) - https://www.vorpx.com/supported-games/ - checked 2026-11-29 - new - [reported]
+- PCGamingWiki answers through its API (the page itself gave 403): last edit 2026-11-21 only removed an AI note - https://www.pcgamingwiki.com/wiki/Alice:_Madness_Returns - checked 2026-11-29 - new - [reported]
+- Searched again, nothing found: an Alice VR mod, Luke Ross, Flat2VR, a UE3 VR injector (web search and GitHub search) - checked 2026-11-29 - [reported]
+- A third-party VR mod for another 32-bit D3D9 game (Psychonauts, 2005) uses a d3d9 proxy into a DXVK fork with an OpenXR session; see the library inbox drop `2026-11-29-gr-dxvk-openxr-d3d9-vr-pattern.md` - checked 2026-11-29 - new - [reported]; the same route could fit this game - [hypothesis]
+- Not cited: a GitHub repo of this game's Xbox 360 disc data (distributes game material) - checked 2026-11-29 - not for us
