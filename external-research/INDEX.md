@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. PCGamingWiki and Nexus refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-12-02 (CHECK-IN, by /gr in /lanes:fullscan); before that 2026-11-29 (CHECK-IN); first FULL pass 2026-11-21. PCGamingWiki and Nexus refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ## Engine and modding
 - UE3, engine build 6760, package version 690; UE Explorer lists it as working (scripts) - https://github.com/EliotVU/Unreal-Library - checked 2026-11-21 - new - [reported]
@@ -39,3 +39,11 @@ MadnessPatch first (frame-rate-independent physics and a console). Then stereo t
 - Searched again, nothing found: an Alice VR mod, Luke Ross, Flat2VR, a UE3 VR injector (web search and GitHub search) - checked 2026-11-29 - [reported]
 - A third-party VR mod for another 32-bit D3D9 game (Psychonauts, 2005) uses a d3d9 proxy into a DXVK fork with an OpenXR session; see the library inbox drop `2026-11-29-gr-dxvk-openxr-d3d9-vr-pattern.md` - checked 2026-11-29 - new - [reported]; the same route could fit this game - [hypothesis]
 - Not cited: a GitHub repo of this game's Xbox 360 disc data (distributes game material) - checked 2026-11-29 - not for us
+
+## Check-in 2026-12-02
+- MadnessPatch still at 4.0.5 (2026-11-28); no commit since - https://github.com/Wemino/MadnessPatch/releases - checked 2026-12-02 - [reported]
+- ReDecked still at v1.3; only README edits since (2026-11-29: "a MadnessPatch fork made for the Steam Deck OLED", achievement sound/rumble, fast-forward for unskippable cutscenes); no code change - https://github.com/PixelCraftWizard/Alice-Madness-Returns-ReDecked/commits - checked 2026-12-02 - [reported]
+- PCGamingWiki: no edit since 2026-11-21 (API) - https://www.pcgamingwiki.com/wiki/Alice:_Madness_Returns - checked 2026-12-02 - [reported]
+- VorpX list still names "Alice Madness Returns" (a plain name list, no profile details) - https://www.vorpx.com/supported-games/ - checked 2026-12-02 - [reported]
+- Not cited: a new Android ARM64 port (repo created 2026-11-29, README and APK pre-releases only, v0.4.0-beta 2026-12-01) built by static recompilation of the Xbox 360 executable; it ships no game files, but its APK likely carries code derived from the game, and it does not help a PC VR mod - checked 2026-12-02 - not for us
+- Searched again, nothing found: an Alice VR mod (web search; GitHub repos updated since 2026-11-28) - checked 2026-12-02 - [reported]. No page tried to give instructions.
